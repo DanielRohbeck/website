@@ -269,7 +269,7 @@ def imprint_body(c):
 <h2>Inhalte</h2>
 <p>Diese Website ist ein persönliches Profil mit Arbeitsproben. Sie gibt meine eigene Sicht wieder und keine Stellungnahme eines früheren oder heutigen Arbeitgebers. Genannte Marken und Produktnamen gehören ihren jeweiligen Inhabern.</p>
 <h2>Bildnachweise</h2>
-<p>Fotos von Rodrigo Soares, Wolkensegler Agentur, Winston Chen, Daniel Stenholm und ein Segel-Foto über Unsplash (Unsplash-Lizenz). Portrait: privat.</p>
+<p>Fotos von Rodrigo Soares, Wolkensegler Agentur, Winston Chen, Daniel Stenholm, Jordan Steranka und ein Segel-Foto über Unsplash (Unsplash-Lizenz). Portrait: privat.</p>
 </div>"""
 
 
@@ -337,6 +337,7 @@ h1:focus{outline:none}
 .wrap{max-width:1280px;margin:0 auto}
 body{overflow-wrap:break-word}
 html[lang=de] :is(.kpi p,.facts dd,.tile p,.stage .d,.step .sc){hyphens:auto;-webkit-hyphens:auto}
+html[lang=de] .facts dd{hyphenate-limit-chars:auto 4 4;-webkit-hyphenate-limit-before:4;-webkit-hyphenate-limit-after:4}
 @media (max-width:759px){html[lang=de] :is(.pts li,.rs,.card .ct,.full p){hyphens:auto;-webkit-hyphens:auto}}
 .eyebrow{font:500 12px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-t)}
 .js [data-view]:not(.on){display:none}
@@ -427,7 +428,7 @@ html[lang=de] :is(.kpi p,.facts dd,.tile p,.stage .d,.step .sc){hyphens:auto;-we
 .chap-m{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 
 /* timeline */
-.thread{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:clamp(36px,4.5vw,56px) 0 clamp(8px,1.6vw,24px)}
+.thread{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);margin:clamp(36px,4.5vw,56px) 0 clamp(8px,1.6vw,24px)}
 .thread::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:linear-gradient(90deg,var(--line),var(--teal))}
 .step{position:relative;padding-top:32px;padding-right:12px;display:grid;gap:2px}
 .step::before{content:"";position:absolute;left:0;top:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:2px solid var(--teal);box-sizing:border-box}
@@ -548,7 +549,7 @@ html[lang=de] :is(.kpi p,.facts dd,.tile p,.stage .d,.step .sc){hyphens:auto;-we
   .card .ct{margin-top:0;font-size:19px;line-height:1.1}
   .facts dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
   .rt{font-size:20px}.rs{font-size:14.5px}
-  .step{padding-right:6px}.step b{font-size:16px}.step .yr{font-size:10.5px;letter-spacing:0}.step .sc{font-size:12px;line-height:1.35}
+  .step{padding-right:8px;align-content:start}.step b{font-size:14px}.step .yr{font-size:10px;letter-spacing:0;min-height:2.5em}.step .sc{font-size:11.5px;line-height:1.35}
   .chap-m{font-size:11px}
 }
 """
