@@ -47,7 +47,7 @@ HOME = {
     ],
     "career": [
         ("Portfolio & Program Lead · Mercedes-Benz", "2022 – heute", "Order-to-Handover-Transformation: fünf Agile Release Trains in einem Portfolio, von der strategischen Planung bis zur operativen Steuerung."),
-        ("Head of Data & Solutions · MB Consulting", "2017 – 2022", "Mitaufbau der internen Digitalberatung, danach Aufbau des Data-Science- und Plattform-Teams im Digital Accelerator."),
+        ("Head of Data & Solutions · Mercedes-Benz Management Consulting", "2017 – 2022", "Mitaufbau der internen Digitalberatung, danach Aufbau des Data-Science- und Plattform-Teams im Digital Accelerator."),
         ("Team Lead & PM · Mercedes pay", "2015 – 2017", "Aufbau von Mercedes pay zum zentralen Payment-Provider für Daimler und car2go."),
         ("Gründer SQwallet · COO · mr. net group", "2011 – 2014", "Aufbau eines gruppenweiten Produktteams, Mobile Payment bis zum Stadtpiloten, als COO Neuaufstellung von IT und Finance."),
         ("Controller · Daimler AG", "2009 – 2011", "Profitabilitätsrechnung und Zielsetzung für Produktprojekte und die strategische Planung."),
