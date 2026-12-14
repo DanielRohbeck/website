@@ -275,7 +275,7 @@ CASES = {
         "facts": [("Role", "COO of mr. nexnet and Head of Business Development for the group"),
                   ("Organization", "mr. nexnet, the outsourcing company of the mr. net group"),
                   ("Model", "Base fee plus a price per invoice or transaction, surcharges per service module"),
-                  ("Period", "05/2011 – 08/2014")],
+                  ("Period", "05/2011 – 09/2014")],
         "sections": [
             {"label": "01 · Challenge", "title": "New business models with no billing to match",
              "points": ["Subscriptions and micropayments were just arriving in the media world. **Hardly anyone knew how to bill, book and collect very small amounts economically.**",

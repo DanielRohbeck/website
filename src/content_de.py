@@ -242,7 +242,7 @@ CASES = {
         "facts": [("Rolle", "COO mr. nexnet und Head of Business Development der Gruppe"),
                   ("Organisation", "mr. nexnet, Outsourcing-Gesellschaft der mr. net group"),
                   ("Modell", "Grundgebühr plus Preis je Rechnung oder Transaktion, Zuschläge je Leistungsbaustein"),
-                  ("Zeitraum", "05/2011 – 08/2014")],
+                  ("Zeitraum", "05/2011 – 09/2014")],
         "sections": [
             {"label": "01 · Ausgangslage", "title": "Neue Geschäftsmodelle, für die es keine Abrechnung gab",
              "points": ["Abos und Micropayments kamen in der Medienwelt gerade auf. **Kaum jemand wusste, wie man Kleinstbeträge wirtschaftlich abrechnet, verbucht und einzieht.**",
