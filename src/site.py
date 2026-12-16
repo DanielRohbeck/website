@@ -150,6 +150,8 @@ def home(c):
     row = lambda t, sub, meta="": (f'<div class="row"><div><b class="rt">{E(t)}</b><p class="rs">{E(sub)}</p></div>'
                                     + (f'<span class="rm">{E(meta)}</span>' if meta else "") + "</div>")
     career = "".join(row(t, sub, yrs) for t, yrs, sub in HOME["career"])
+    skills = "".join(row(t, sub) for t, sub in HOME["skills"])
+    industries = "".join(row(t, sub, yrs) for t, yrs, sub in HOME["industries"])
     side = "".join(row(t, sub) for t, sub in HOME["side"])
     persona = "".join(row(t, sub) for t, sub in HOME["personality"])
     thread = "".join(f'<a class="step" href="#{x["case"]}"><span class="yr">{E(x["yr"])}</span><b>{E(x["name"])}</b>'
@@ -187,8 +189,10 @@ def home(c):
     {chapter(HOME['about_label'], HOME['about_meta'])}
     <div class="about-head"><h2 class="h-xl">{E(HOME['about_title'])}</h2><p>{E(HOME['about_lead'])}</p></div>
     <div class="about-grid">
-      <div><h3 class="eyebrow">{E(UI['career'])}</h3><div class="rows">{career}</div><p class="edu">{E(HOME['education'])}</p></div>
-      <div><h3 class="eyebrow">{E(UI['side'])}</h3><div class="rows">{side}</div>
+      <div><h3 class="eyebrow">{E(UI['career'])}</h3><div class="rows">{career}</div><p class="edu">{E(HOME['education'])}</p>
+        <h3 class="eyebrow grp">{E(UI['skills'])}</h3><div class="rows">{skills}</div></div>
+      <div><h3 class="eyebrow">{E(UI['industries'])}</h3><div class="rows">{industries}</div>
+        <h3 class="eyebrow grp">{E(UI['side'])}</h3><div class="rows">{side}</div>
         <h3 class="eyebrow grp">{E(UI['personality'])}</h3><div class="rows">{persona}</div></div>
     </div>
   </div>
@@ -437,7 +441,7 @@ html[lang=de] .facts dd{hyphenate-limit-chars:auto 4 4;-webkit-hyphenate-limit-b
 .step b{font-stretch:72%;font-weight:700;font-size:clamp(19px,2vw,26px);line-height:1.1;color:var(--ink)}
 .step .sc{font-size:14px;color:var(--muted)}
 .step:hover b{color:var(--teal-t)}
-/* about lists: one row style for career, side projects and personality */
+/* about lists: one row style for career, skills, industries, side projects and personality */
 .rows{margin-top:20px}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:16px 0;border-top:1px solid var(--line)}
 .row:last-child{border-bottom:1px solid var(--line)}

@@ -121,7 +121,7 @@ html[lang=de] .facts dd{hyphenate-limit-chars:auto 4 4;-webkit-hyphenate-limit-b
 .step b{font-stretch:72%;font-weight:700;font-size:clamp(19px,2vw,26px);line-height:1.1;color:var(--ink)}
 .step .sc{font-size:14px;color:var(--muted)}
 .step:hover b{color:var(--teal-t)}
-/* about lists: one row style for career, side projects and personality */
+/* about lists: one row style for career, skills, industries, side projects and personality */
 .rows{margin-top:20px}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:16px 0;border-top:1px solid var(--line)}
 .row:last-child{border-bottom:1px solid var(--line)}
